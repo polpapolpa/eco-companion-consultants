@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="t d">
+<title id="t">Climate and nature landscape</title><desc id="d">Original illustration of mountains, mixed forest, rice fields, waterways and renewable energy.</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#E6F0EB"/><stop offset="1" stop-color="#F5F5F0"/></linearGradient><linearGradient id="water" x2="0" y2="1"><stop stop-color="#C1D6C9"/><stop offset="1" stop-color="#6E9A8D"/></linearGradient><pattern id="rows" width="55" height="34" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)"><path d="M0 12 H55" stroke="#A6BA78" stroke-width="5" opacity=".65"/></pattern></defs>
+<rect width="1200" height="750" fill="url(#sky)"/><circle cx="925" cy="158" r="77" fill="#C5A065" opacity=".9"/>
+<path d="M0 389 236 167 378 301 536 133 773 366 911 245 1200 401V750H0Z" fill="#98B4A2"/>
+<path d="M0 418 197 293 343 374 529 257 747 414 966 313 1200 431V750H0Z" fill="#6B9A83"/>
+<path d="M0 455 Q250 337 482 460 T1200 421V750H0Z" fill="#366A53"/>
+<path d="M0 548 Q300 459 606 541 T1200 492V750H0Z" fill="#9CB77B"/>
+<path d="M650 475 Q829 515 741 567 T844 655 L1122 750H704 Q597 668 646 608 T591 536Z" fill="url(#water)"/>
+<path d="M0 583 481 499 633 577 547 750H0Z" fill="#548052"/><path d="M0 583 481 499 633 577 547 750H0Z" fill="url(#rows)"/>
+<path d="M0 637 568 550 M0 705 582 610 M280 750 587 655" stroke="#E7DAAE" stroke-width="6" fill="none"/>
+<path d="M857 592 1200 535V750H1137Z" fill="#7FA05D"/><path d="M857 592 1200 535V750H1137Z" fill="url(#rows)"/>
+<g fill="#0F392B"><path d="M40 520 87 404 134 520Z"/><path d="M93 532 149 388 205 532Z"/><path d="M180 529 227 413 274 529Z"/><path d="M261 507 302 406 343 507Z"/><path d="M335 513 381 396 427 513Z"/></g>
+<g stroke="#315A49" stroke-width="6" stroke-linecap="round"><path d="M960 400V264 M960 264 910 243 M960 264 974 210 M960 264 995 303"/><path d="M1063 420V314 M1063 314 1027 288 M1063 314 1073 270 M1063 314 1091 347"/></g>
+<g fill="#0F392B"><circle cx="960" cy="264" r="7"/><circle cx="1063" cy="314" r="6"/></g>
+<rect x="0" y="0" width="1200" height="750" fill="none" stroke="#0F392B" stroke-opacity=".12" stroke-width="3"/>
+</svg>
