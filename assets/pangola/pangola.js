@@ -9,6 +9,6 @@
   const lang = button.dataset.language;
   document.documentElement.lang = lang;
   document.querySelectorAll('[data-language]').forEach(item => item.setAttribute('aria-pressed', String(item.dataset.language === lang)));
-  document.querySelector('meta[name="description"]').content = lang === 'th' ? 'Pangola Farm ศูนย์การเรียนรู้ธรรมชาติและความหลากหลายทางชีวภาพของ Eco Companion กิจกรรมสำหรับเด็ก นักเรียน และนักศึกษาทั้งไทยและต่างประเทศ' : 'Pangola Farm is Eco Companion’s biodiversity learning hub for children, schools and university groups from Thailand and abroad.';
+  document.querySelector('meta[name="description"]').content = lang === 'th' ? "Pangola Farm — Biodiversity Hub ของ Eco Companion เรื่องราวของป่าผืนเล็ก ควายใจดี และเพื่อน ๆ เตรียมพบ Pangola Craft Day ครั้งที่ 1 ตอน ลูกแหง่ เร็ว ๆ นี้" : "Pangola Farm, Eco Companion’s Biodiversity Hub: a little forest, a gentle buffalo and friends. Meet our first Pangola Craft Day: Luk Ngae, coming soon.";
  }));
 })();
